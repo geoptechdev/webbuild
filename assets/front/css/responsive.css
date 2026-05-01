@@ -1,0 +1,424 @@
+@media (max-width: 1199px) {
+
+  .work .work-slider .owl-controls .owl-nav div.owl-prev {
+    left: 0px;
+  }
+
+  .work .work-slider .owl-controls .owl-nav div.owl-next {
+    right: 0px;
+  }
+
+  .our-gallery .portfolioContainer .portfolio-item .item .img .content {
+    padding: 7px 20px 7px 25px;
+  }
+
+  .section-title .title {
+    font-size: 50px;
+    line-height: 60px;
+  }
+
+  .our-gallery .portfolioFilter .portfolioFilter-menu .protfolio-filter .filter {
+    padding: 9px 35px;
+  }
+
+  .apply-now .content .title {
+    font-size: 40px;
+    line-height: 50px;
+    font-weight: 600;
+  }
+
+  .serch-area .content .title {
+    font-size: 34px;
+    line-height: 44px;
+  }
+  .mainmenu-area .navbar #main_menu .navbar-nav .nav-link {
+    padding: 30px 5px;
+  }
+}
+
+@media (max-width: 991px) {
+  .contact-area.contact-page .right-area {
+    margin-top: 50px !important;
+  }
+
+  .hero-area .content .title {
+    font-size: 40px;
+    line-height: 50px;
+  }
+
+  .hero-area .content .sub-title {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .model-serch-form-wrapper ul {
+    flex-wrap: wrap;
+  }
+
+  .model-serch-form-wrapper ul li input {
+    height: 50px;
+    margin-bottom: 15px;
+  }
+
+  .model-serch-form-wrapper ul li {
+    width: 100%;
+  }
+
+  .mainmenu-area .navbar #main_menu .navbar-nav .nav-link {
+    padding: 8px 10px;
+  }
+
+  .hero-area {
+    padding: 130px 0px 130px;
+  }
+
+  .mainmenu-area .navbar #main_menu .navbar-nav {
+    padding-top: 10px;
+  }
+
+  .fixed-height {
+    max-height: 280px;
+    -webkit-overflow-y: scroll;
+    -moz-overflow-y: scroll;
+    overflow-y: scroll;
+  }
+
+  .about .about-img {
+    margin-bottom: 50px;
+    ;
+  }
+
+  .skills .skill-area {
+    margin-bottom: 60px;
+  }
+
+  .new-faces-section .new-face-leftarea {
+    margin-bottom: 30px;
+  }
+
+  .mainmenu-area .navbar {
+    padding: 8px 0px 8px 0px;
+  }
+
+  .mainmenu-area .navbar .social-links .links {
+    width: 50px;
+    padding: 8px 0px;
+  }
+
+  .mainmenu-area .navbar .social-links .links li a {
+    font-size: 14px;
+  }
+
+  .mainmenu-area .navbar .social-links .links li {
+    margin: 0px 0px;
+  }
+
+
+  .about .about-content .content .head-font {
+    font-size: 20px;
+  }
+
+  .mainmenu-area .navbar #main_menu .navbar-nav .nav-item .dropdown-menu {
+    position: relative;
+    top: 0;
+  }
+
+  .awards-categori .single-categori .title {
+    font-size: 20px;
+  }
+
+  .footer .left-area .contact-info .single-info .title {
+    font-size: 20px;
+  }
+
+  .about-page .medel-poperty {
+    margin-bottom: 50px;
+  }
+
+  .blog .blog-box .details .blog-title {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .breadcrumb-area .title {
+    font-size: 40px;
+    line-height: 50px;
+  }
+
+  .our-gallery .portfolioContainer .portfolio-item .item .img img {
+    width: 100%;
+  }
+
+  .feature-model .model-slider .owl-controls .owl-nav div.owl-prev {
+    left: 0px;
+  }
+
+  .feature-model .model-slider .owl-controls .owl-nav div.owl-next {
+    right: 0px;
+  }
+
+  .model-details .model-gallery-image {
+    margin-top: 30px;
+  }
+
+  .model-details .model-gallery-image img {
+    width: 100%;
+  }
+
+  .gallery-section-inner-page .grid .grid-item {
+    -ms-flex: 0 0 50%;
+    -webkit-box-flex: 0;
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 10px 10px;
+    width: 100%;
+  }
+
+  .mainmenu-area nav.navbar {
+    position: relative;
+  }
+
+  .mainmenu-area nav.navbar .mybtn1 {
+    position: absolute;
+    top: 11px;
+    right: 60px;
+  }
+  .blog {
+    padding: 70px 0px 70px;
+  }
+
+
+}
+
+@media (max-width: 767px) {
+  .section-title .title {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .feature-model .single-model .content {
+    padding: 7px 20px 7px 30px;
+  }
+
+  .apply-now .content .title {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .apply-now .content .text {
+    font-size: 18px;
+  }
+
+  .new-faces-section .new-face-leftarea .thumb-area .right .name {
+    font-size: 18px;
+    line-height: 28px;
+    margin-bottom: 5px;
+  }
+
+  .testimonial .single-testimonial .review-text p {
+    margin-bottom: 0px;
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .section-title .sub-title {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .breadcrumb-area .title {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .model-details .model-details-content .details-title .title {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .contact-area .left-area .contact-info .header .title {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .contact-area .left-area .contact-info .single-info .title {
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  .gallery-section-inner-page .gallery-item-button button {
+    padding: 6px 20px;
+  }
+
+}
+
+
+@media (max-width: 575px) {
+  .comment-area .all-comment-list li .single-comment.replay {
+    margin-top: 20px;
+
+  }
+
+  .breadcrumb-area {
+    padding: 70px 0px 70px;
+    background: url(../images/breadcrumb.jpg);
+  }
+  .serch-area .content .model-serch-form-wrapper ul li button {
+    height: 50px;
+}
+
+}
+
+
+@media (max-width: 500px) {
+  .our-gallery .portfolioFilter .portfolioFilter-menu .protfolio-filter .filter {
+    padding: 5px 20px;
+  }
+
+  .model-serch-form-wrapper ul li button {
+    width: 130px;
+    height: 50px;
+    padding: 0px 30px;
+  }
+
+  .hero-area .content {
+    padding: 40px 15px 50px;
+  }
+
+  .hero-area .content .title {
+    font-size: 34px;
+    line-height: 44px;
+  }
+
+  .hero-area .content .sub-title {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .apply-now .content .title {
+    font-size: 24px;
+    line-height: 34px;
+  }
+
+  .apply-now .content .text {
+    font-size: 16px;
+  }
+
+  .new-faces-section .new-face-leftarea .thumb-area {
+    display: flow-root;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .new-faces-section .new-face-leftarea .thumb-area .left {
+    display: flow-root;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .new-faces-section .new-face-leftarea .thumb-area .left {
+    width: 100%;
+  }
+
+  .new-faces-section .new-face-leftarea .thumb-area .left .num {
+    display: block;
+    margin-right: 0px;
+    margin: 0 auto;
+    margin-bottom: 10px;
+  }
+
+  .mainmenu-area .navbar .navbar-brand img {
+    max-width: 130px;
+  }
+
+  .mainmenu-area nav.navbar .mybtn1 {
+    padding: 5px 15px;
+  }
+
+}
+
+@media (max-width: 414px) {
+  .comment-area .all-comment li .single-comment{
+    display: flow-root;
+  }
+  .comment-area .all-comment li .single-comment .left-area {
+    text-align: left;
+    padding-right: 0px;
+    margin-right: 0px;
+    margin-bottom: 10px;
+  }
+  .comment-area .all-comment li .single-comment .left-area::before{
+    display: none;
+  }
+  .comment-area .all-comment li .replay-area {
+    position: relative;
+    padding-left: 00px;
+    margin-bottom: 20px;
+  }
+  .comment-area .all-comment li .replay-review {
+    margin-left: 30px;
+  }
+  .mainmenu-area nav.navbar .mybtn1 {
+    padding: 8px 10px;
+    font-size: 12px;
+    right: 45px;
+}
+.mainmenu-area .navbar .navbar-brand img {
+  max-width: 110px;
+}
+.hero-area {
+  padding: 70px 0px 70px;
+}
+.hero-area .content .model-serch-form-wrapper ul li input {
+  height: 40px;
+}
+.hero-area .content .model-serch-form-wrapper ul li i {
+  top: 12px;
+}
+.hero-area .content .model-serch-form-wrapper ul li button {
+  height: 40px;;
+}
+.hero-area .content .title {
+  font-size: 29px;
+  line-height: 35px;
+}
+.hero-area .content .sub-title {
+  font-size: 14px;
+  line-height: 24px;
+}
+.serch-area .content .model-serch-form-wrapper ul li input {
+  height: 40px;
+}
+.serch-area .content .model-serch-form-wrapper ul li i {
+  top: 12px;
+}
+.serch-area .content .model-serch-form-wrapper ul li button {
+  height: 40px;
+}
+.blog .blog-box .blog-images .date {
+  height: 70px;
+}
+.breadcrumb-area .title {
+  font-size: 24px;
+  line-height: 30px;
+}
+
+.info-section ul.social-links li {
+    margin-bottom: 5px;
+}
+.model-details {
+    padding: 70px 0px;
+}
+}
+
+@media (max-width: 359px) {
+  .our-gallery .portfolioContainer .portfolio-item.col-6 {
+    flex: 100%;
+    max-width: 100%;
+  }
+
+  .categori-section .col-6 {
+    flex: 100%;
+    max-width: 100%;
+  }
+}
